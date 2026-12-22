@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: relay-entry
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    autoDeployTrigger: commit
+    envVars:
+      - key: CONFIG_URL
+        sync: false
