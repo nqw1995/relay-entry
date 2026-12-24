@@ -635,3 +635,5 @@ if (SELFPROBE_MS > 0) {
 }
 
 server.listen(PORT, '0.0.0.0', () => console.log('listening on', PORT));
+
+// redeploy trigger: 2026-12-24T23:55+08:00 (force Render rebuild after upstream timeouts)
